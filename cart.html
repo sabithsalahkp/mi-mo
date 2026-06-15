@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | mi&mo kids</title>
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="icon" href="./assets/favicon/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="./assets/favicon/apple-icon-180x180.png">
+  <link rel="manifest" href="./assets/favicon/manifest.json">
+  <meta name="theme-color" content="#7b3f22">
+</head>
+<body class="cart-page">
+  <header class="header">
+    <a class="brand" href="index.html"><img src="assets/logo/1781157546777.png" alt="mi&mo kids logo"><span>mi&mo kids</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="catalog.html">Catalog</a><a href="contact.html">Contact</a><a href="cart.html" class="cart-pill">Cart <b id="cartCount">0</b></a></nav>
+  </header>
+  <main>
+    <section class="page-head pattern-card"><p class="tag">final step</p><h1>Your cart</h1><p>Check items, size, color and quantity. Then send order to WhatsApp.</p></section>
+    <section id="cartItems" class="cart-list"></section>
+    <section id="orderModal" class="order-modal hidden">
+      <div class="order-modal-card pattern-card">
+        <button class="modal-close" type="button" onclick="closeOrderModal()">×</button>
+        <p class="tag">customer details</p>
+        <h2>Confirm your order</h2>
+        <p class="modal-note">Enter details only after checking your cart.</p>
+        <label>Your name<input id="customerName" type="text" placeholder="Enter your name"></label>
+        <label>Phone number<input id="customerPhone" type="tel" placeholder="Enter phone number"></label>
+        <label>Address<textarea id="customerAddress" rows="4" placeholder="Enter delivery address"></textarea></label>
+        <button class="btn primary full" type="button" onclick="confirmOrderToWhatsApp()">Confirm Order</button>
+      </div>
+    </section>
+  </main>
+  <div class="bottom-bar"><div>Total <b>₹<span id="cartTotal">0</span></b></div><button class="btn primary" onclick="openOrderModal()">Place Order</button></div>
+  <script src="js/config.js?v=4"></script>
+  <script src="js/cart.js?v=4"></script>
+  <script src="js/sheet-sync.js?v=4"></script>
+  <script src="js/app.js?v=4"></script>
+  <script>initCartPage();</script>
+</body>
+</html>

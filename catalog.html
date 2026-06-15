@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Catalog | mi&mo kids</title>
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="icon" href="./assets/favicon/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="./assets/favicon/apple-icon-180x180.png">
+  <link rel="manifest" href="./assets/favicon/manifest.json">
+  <meta name="theme-color" content="#7b3f22">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><img src="assets/logo/1781157546777.png" alt="mi&mo kids logo"><span>mi&mo kids</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="catalog.html">Catalog</a><a href="contact.html">Contact</a><a href="cart.html" class="cart-pill">Cart <b id="cartCount">0</b></a></nav>
+  </header>
+
+  <main>
+    <section class="page-head pattern-card">
+      <p class="tag">order catalog</p>
+      <h1 id="catalogHeading">Choose a category</h1>
+      <p id="catalogText">Choose your favorites from our collection and find the perfect match for your child's style and comfort.</p>
+    </section>
+    <section class="section" id="categorySection"><div class="category-grid" id="categoryGrid"></div></section>
+    <section class="section hidden" id="productsSection"><div class="product-grid" id="productGrid"></div></section>
+  </main>
+
+  <a class="floating-cart" href="cart.html">Cart <b id="floatCartCount">0</b></a>
+  <footer>© mi&mo kids. All Rights Reserved.</footer>
+  <script src="js/config.js?v=4"></script>
+  <script src="js/cart.js?v=4"></script>
+  <script src="js/sheet-sync.js?v=4"></script>
+  <script src="js/app.js?v=4"></script>
+  <script>initCatalog();</script>
+</body>
+</html>
